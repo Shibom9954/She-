@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>She’s the One My Heart Chose Without Asking 💖</title>
+
+  <nav class="navbar">
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="letter.html">A Letter to Her 💌</a></li>
+    <li><a href="about her.html">About Her💗</a></li>
+  </ul>
+</nav>
+
+  <style>
+
+    .navbar {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  border-radius: 20px;
+  margin: 20px auto;
+  width: fit-content;
+  padding: 10px 20px;
+  box-shadow: 0 0 20px rgba(255, 192, 203, 0.4);
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.navbar a:hover {
+  color: #ff8fab;
+  text-shadow: 0 0 10px #ff8fab;
+}
+
+    .reveal {
+  opacity: 0;
+  transform: translateY(50px);
+  transition: all 1.2s ease;
+}
+
+.reveal.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+    @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins:wght@300;400&display=swap');
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #ffe4ec, #fff0f5, #fff5f7, #fef6ff);
+      min-height: 100vh;
+      overflow-x: hidden;
+      position: relative;
+      color: #333;
+    }
+
+    /* Floating hearts */
+    .heart {
+      position: absolute;
+      color: #ff6b9a;
+      font-size: 18px;
+      opacity: 0.7;
+      animation: float 10s linear infinite;
+    }
+
+    @keyframes float {
+      0% { transform: translateY(100vh) scale(0.7); opacity: 0.6; }
+      50% { opacity: 1; }
+      100% { transform: translateY(-10vh) scale(1.1); opacity: 0; }
+    }
+
+    /* Header Section */
+    header {
+      text-align: center;
+      padding: 80px 20px 40px;
+      animation: fadeInDown 1.5s ease forwards;
+      position: relative;
+      z-index: 10;
+    }
+
+    @keyframes fadeInDown {
+      0% { opacity: 0; transform: translateY(-40px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+
+    .hero-image {
+      width: 220px;
+      height: 220px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 5px solid rgba(255, 255, 255, 0.6);
+      box-shadow: 0 10px 25px rgba(255, 105, 135, 0.4),
+                  0 0 30px rgba(255, 182, 193, 0.5);
+      backdrop-filter: blur(10px);
+      background: rgba(255,255,255,0.4);
+      animation: floatImage 5s ease-in-out infinite;
+    }
+
+    @keyframes floatImage {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-12px); }
+    }
+
+    header h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 2.8rem;
+      color: #c2185b;
+      margin: 25px 0 12px;
+      text-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    }
+
+    header p {
+      color: #666;
+      font-size: 1rem;
+      letter-spacing: 0.5px;
+    }
+
+    /* Main Container */
+    .container {
+      max-width: 900px;
+      margin: 60px auto;
+      background: rgba(255, 255, 255, 0.3);
+      backdrop-filter: blur(15px);
+      border-radius: 25px;
+      padding: 50px 40px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+      animation: fadeUp 1.2s ease forwards;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .container:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 15px 35px rgba(255,105,135,0.25);
+    }
+
+    @keyframes fadeUp {
+      0% { opacity: 0; transform: translateY(50px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+
+    .container p {
+      margin-bottom: 25px;
+      font-size: 1.1rem;
+      line-height: 1.9;
+      color: #333;
+      text-align: justify;
+      opacity: 0;
+      transform: translateY(20px);
+      animation: textFade 1s ease forwards;
+    }
+
+    .container p:nth-child(1) { animation-delay: 0.2s; }
+    .container p:nth-child(2) { animation-delay: 0.4s; }
+    .container p:nth-child(3) { animation-delay: 0.6s; }
+    .container p:nth-child(4) { animation-delay: 0.8s; }
+    .container p:nth-child(5) { animation-delay: 1s; }
+
+    @keyframes textFade {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .container p::first-letter {
+      font-size: 1.7rem;
+      color: #e11d48;
+      font-weight: bold;
+    }
+
+    .container::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -75%;
+  width: 50%;
+  height: 100%;
+  background: linear-gradient(120deg, rgba(255,255,255,0.2), rgba(255,255,255,0));
+  transform: skewX(-25deg);
+  transition: left 0.8s ease;
+}
+.container:hover::before {
+  left: 125%;
+}
+
+
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 50px 20px 40px;
+      color: #555;
+      font-size: 1rem;
+      animation: fadeIn 2s ease forwards;
+    }
+
+    footer span {
+      color: #e11d48;
+      font-weight: 600;
+    }
+
+    @keyframes fadeIn {
+      0% { opacity: 0; }
+      100% { opacity: 1; }
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      header h1 {
+        font-size: 2.2rem;
+      }
+      .hero-image {
+        width: 160px;
+        height: 160px;
+      }
+      .container {
+        padding: 30px 25px;
+      }
+    }
+
+    @keyframes gradientMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+body {
+  background: linear-gradient(-45deg, #ffe6eb, #fff0f8, #fbe9ff, #ffe9f5);
+  background-size: 400% 400%;
+  animation: gradientMove 10s ease infinite;
+}
+
+    
+  </style>
+</head>
+<body>
+
+  <!-- Floating Hearts Animation -->
+  <script>
+    for (let i = 0; i < 25; i++) {
+      const heart = document.createElement('div');
+      heart.classList.add('heart');
+      heart.innerHTML = '❤️';
+      heart.style.left = Math.random() * 100 + 'vw';
+      heart.style.animationDuration = 6 + Math.random() * 6 + 's';
+      heart.style.fontSize = 14 + Math.random() * 20 + 'px';
+      document.body.appendChild(heart);
+    }
+  </script>
+
+<script>
+  const reveals = document.querySelectorAll('.reveal');
+  window.addEventListener('scroll', () => {
+    reveals.forEach(el => {
+      const windowHeight = window.innerHeight;
+      const revealTop = el.getBoundingClientRect().top;
+      if (revealTop < windowHeight - 100) {
+        el.classList.add('active');
+      }
+    });
+  });
+</script>
+
+  <header>
+    <img src="Snapchat-1546718562.jpg" alt="Her Photo" class="hero-image" />
+    <h1>She’s the One My Heart Chose Without Asking 💖</h1>
+    <p>A paragraph written from the soul — by Shibom ✨</p>
+  </header>
+
+  <div class="container">
+    <p class="reveal">She came into my life so unexpectedly — not planned, not searched for — just like a soft breeze that touches your heart without permission 🍃. I never knew that one person could change so much inside me. But she did. She became my reason to smile again, my peace after all the storms 💗💫. It’s like God sent her as a beautiful miracle when I had stopped believing in love, as if she was the angel I had been unknowingly praying for ❤️✨.</p>
+    
+    <p class="reveal">Every day, she lives inside my thoughts — not just as a memory, but as a feeling that never fades 💭🌙. I see her in my dreams, I feel her in my heartbeat, and I carry her name silently in every prayer 💌. She’s not just special — she’s rare. Like a diamond that has no price, no value that words can hold 💎💫. She’s everything pure, everything kind, everything beautiful that this world has ever known.</p>
+
+    <p class="reveal">Every morning when I wake up, the very first thing that flashes in my mind is her smile ☀️❤️. And before I sleep, her face lingers in my heart like a soft light that refuses to fade away 🌙💞. She’s my first thought, my last wish, and everything in between. No matter how many people I meet, my heart only searches for her — because it knows she’s the one it belongs to 💖🔥.</p>
+
+    <p class="reveal">I know she has been through pain, she hides her tears behind her gentle smile 😢. But all I want is to be her reason to smile again, to stand beside her through every darkness, to be her peace when the world feels heavy 🤍🌸. I don’t want to fix her — I just want to hold her, support her, and remind her how precious she truly is.</p>
+
+    <p class="reveal">Her happiness is my happiness, her sadness feels like my own 💔. When she laughs, my soul feels alive; when she cries, my heart shatters into pieces 😭. She’s not just someone I love — she’s the one my heart has chosen forever, the one I’ll never give up on ❤️‍🔥.</p>
+
+    <p class="reveal">I don’t know what destiny holds, but I know one thing for sure — no matter how far she goes, no matter how life changes.....,she’ll always have my love.....my prayers.....and a place in my heart that no one else can ever take 💌🌈.<p style="font-style: italic; color:#b83265; margin-top:5px;"><b>She’s not just my dream — she’s my reality😌.......my last hope🫂💗......and my forever😭.......</b></p>
+
+   
+
+<button onclick="window.location.href='letter.html'" style="padding:12px 22px; border:none; background:#e11d48; color:white; border-radius:30px; font-size:1rem; cursor:pointer; box-shadow:0 4px 10px rgba(0,0,0,0.2);">
+  A Letter Her 💌
+</button>
+
+
+<button onclick="window.location.href='about her.html'" style="padding:12px 22px; border:none; background:#e11d48; color:white; border-radius:30px; font-size:1rem; cursor:pointer; box-shadow:0 4px 10px rgba(0,0,0,0.2);">
+   About Her💗
+</button>
+</div>
+    
+
+  <footer>
+    Made with ❤️ by <span>Shibom</span> — for the one who means everything 💞
+  </footer>
+
+</body>
+</html>

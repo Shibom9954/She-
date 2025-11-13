@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>A Letter To Her 💌</title>
+
+   <nav class="navbar">
+  
+
+</nav>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins:wght@300;400&display=swap');
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(-45deg, #ffe4ec, #fff0f5, #fff5f7, #fef6ff);
+      background-size: 400% 400%;
+      animation: gradientMove 10s ease infinite;
+      color: #333;
+      overflow-x: hidden;
+      padding: 50px 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    @keyframes gradientMove {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 2.6rem;
+      color: #c2185b;
+      text-align: center;
+      margin-bottom: 20px;
+      animation: fadeDown 1.2s ease forwards;
+    }
+
+    @keyframes fadeDown {
+      from { opacity: 0; transform: translateY(-40px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .letter {
+      max-width: 850px;
+      background: rgba(255, 255, 255, 0.35);
+      backdrop-filter: blur(20px);
+      border-radius: 25px;
+      padding: 50px 40px;
+      box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+      animation: fadeUp 1.2s ease forwards;
+      position: relative;
+    }
+
+    @keyframes fadeUp {
+      0% { opacity: 0; transform: translateY(60px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+
+    .letter p {
+      font-size: 1.15rem;
+      line-height: 1.9;
+      color: #333;
+      text-align: justify;
+      margin-bottom: 25px;
+      animation: textFade 1.5s ease forwards;
+      opacity: 0;
+    }
+
+    .letter p:nth-child(1) { animation-delay: 0.3s; }
+    .letter p:nth-child(2) { animation-delay: 0.5s; }
+    .letter p:nth-child(3) { animation-delay: 0.7s; }
+    .letter p:nth-child(4) { animation-delay: 0.9s; }
+    .letter p:nth-child(5) { animation-delay: 1.1s; }
+
+    @keyframes textFade {
+      to { opacity: 1; }
+    }
+
+    .signature {
+      text-align: right;
+      margin-top: 40px;
+      font-style: italic;
+      color: #c2185b;
+      font-size: 1.1rem;
+    }
+
+    .back-btn {
+      margin-top: 35px;
+      padding: 12px 25px;
+      background: #e11d48;
+      color: white;
+      border: none;
+      border-radius: 30px;
+      cursor: pointer;
+      font-size: 1rem;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+      transition: all 0.3s ease;
+    }
+
+    .back-btn:hover {
+      background: #d61f5c;
+      transform: translateY(-3px);
+    }
+
+    footer {
+      margin-top: 60px;
+      text-align: center;
+      color: #555;
+      font-size: 0.95rem;
+      animation: fadeIn 2s ease forwards;
+    }
+
+    @keyframes fadeIn {
+      0% { opacity: 0; }
+      100% { opacity: 1; }
+    }
+
+    /* Floating Hearts */
+    .heart {
+      position: absolute;
+      color: #ff6b9a;
+      font-size: 18px;
+      opacity: 0.7;
+      animation: float 10s linear infinite;
+    }
+
+    @keyframes float {
+      0% { transform: translateY(100vh) scale(0.7); opacity: 0.6; }
+      50% { opacity: 1; }
+      100% { transform: translateY(-10vh) scale(1.1); opacity: 0; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Floating Hearts Animation -->
+  <script>
+    for (let i = 0; i < 25; i++) {
+      const heart = document.createElement('div');
+      heart.classList.add('heart');
+      heart.innerHTML = '💖';
+      heart.style.left = Math.random() * 100 + 'vw';
+      heart.style.animationDuration = 6 + Math.random() * 6 + 's';
+      heart.style.fontSize = 14 + Math.random() * 20 + 'px';
+      document.body.appendChild(heart);
+    }
+  </script>
+
+  <h1>A Letter To Her 💌</h1>
+
+  <div class="letter">
+    <p>My dearest love,</p>
+
+<p>I don’t know how to describe what you mean to me — but I’ll still try. 💭You came into my life like a quiet sunrise 🌅, slow yet magical. ✨I wasn’t searching for love, but your presence became the peace I didn’t know I needed. 🌸 Every word you say feels like music 🎶, every silence we share feels like home 🏡.
+You are the calm after all my storms 🌧️➡️☀️, and the warmth after every cold night. ❄️❤️</p>
+
+<p>There are days I wonder if you even realize how much you mean to me 💌.
+You live inside my thoughts like a heartbeat — constant, gentle, and alive 💓.
+You’ve changed how I see love, not as a fairytale, but as something real, patient, and kind 🌹.
+You’ve given my heart a reason to believe again 💖, and for that, I’ll be forever grateful 🙏.</p>
+
+<p>Maybe we’re far apart now 🌍, maybe the world has its plans — but my love doesn’t depend on distance 💫.
+I carry you with me in every prayer 🙏, every hope 🌠, and every little dream I have 💭.
+If ever you feel alone, remember this: somewhere, there’s a heart beating quietly just for you 💞.
+And that heart will never stop caring, no matter what life brings 🕊️.</p>
+
+<p>So, here’s my promise 🤍 — I’ll keep loving you in silence 🤫, supporting you from afar 💫, and wishing you happiness even if it’s not with me 🌻.
+You deserve everything beautiful that life has to offer 🌈.
+You are my poem ✍️, my peace ☁️, and the most beautiful part of my story 💖.</p>
+    <p class="signature">Forever yours,<br>Shibom ❤️</p>
+  </div>
+
+  <button class="back-btn" onclick="window.location.href='index.html'">⬅ Back to Main Page</button>
+
+  <footer>Made with infinite love by Shibom 💞</footer>
+</body>
+</html>
